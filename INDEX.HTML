@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KEYZONE — Premium Keyboard Store</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <a href="#home" class="logo">KEY<span>ZONE</span><i>.</i></a>
+  <nav id="navbar">
+    <a href="#home">Bosh sahifa</a>
+    <a href="#products">Mahsulotlar</a>
+    <a href="#offers">Chegirmalar</a>
+    <a href="#about">Biz haqimizda</a>
+  </nav>
+  <div class="header-right">
+    <button class="round-btn" id="themeBtn">☀</button>
+    <button class="cart-btn" onclick="openCart()">🛒 <b id="cartCount">0</b></button>
+    <button class="round-btn menu-btn" id="menuBtn">☰</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <div class="eyebrow"><span class="live-dot"></span> PREMIUM GAMING COLLECTION</div>
+    <h1>TYPE<br>YOUR <span>POWER.</span></h1>
+    <p>Eng zo‘r mexanik, simsiz va RGB klaviaturalar. Har bir bosishda yangi imkoniyat.</p>
+    <div class="hero-actions">
+      <a href="#products" class="btn btn-primary">Katalogni ko‘rish <span>↗</span></a>
+      <a href="#offers" class="btn btn-outline">Chegirmalar</a>
+    </div>
+    <div class="hero-numbers">
+      <div><strong>40+</strong><small>Modellar</small></div>
+      <div><strong>15+</strong><small>Brendlar</small></div>
+      <div><strong>100%</strong><small>Tanlov erkinligi</small></div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-glow"></div>
+    <img src="https://assets3.razerzone.com/DOmBASBH3fNxsGEUbJRDDJJ06gM=/1920x1280/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fh2a%2Fhd3%2F9538807103518%2Fblackwidow-v3-black-5-500x500.png" alt="Gaming klaviatura">
+    <div class="floating-label">RGB LIGHTING <b>● LIVE</b></div>
+  </div>
+</section>
+
+<section class="brand-strip">
+  <span>RAZER</span><span>LOGITECH</span><span>CORSAIR</span>
+  <span>KEYCHRON</span><span>REDRAGON</span><span>ASUS ROG</span>
+</section>
+
+<section class="showcase">
+  <div class="section-top">
+    <div><span class="eyebrow">FEATURED COLLECTION</span><h2>Tanlangan <span>klaviaturalar</span></h2></div>
+    <div class="slider-controls">
+      <button id="prevSlide">←</button><button id="nextSlide">→</button>
+    </div>
+  </div>
+  <div class="carousel-window">
+    <div class="carousel-track" id="carouselTrack">
+      <article class="hero-slide">
+        <img src="https://assets3.razerzone.com/3RIpibCj5bZjHtMtZLRdCKZT3v8=/1920x1280/https%3A%2F%2Fmedias-p1.phoenix.razer.com%2Fsys-master-phoenix-images-container%2Fhb8%2Fh66%2F9705254125598%2Fhuntsman-v3-pro-2-500x500.png" alt="Razer Huntsman">
+        <div><small>01 / ESPORTS</small><h3>Razer Huntsman V3 Pro</h3><p>Professional gaming performance</p><a href="#products" class="btn btn-primary">Xarid qilish ↗</a></div>
+      </article>
+      <article class="hero-slide purple">
+        <img src="https://redragonshop.com/cdn/shop/files/redragonk596gamingkeyboard_dfd47adf-bf0f-4145-b8aa-5a49831b12ea_1200x1200.jpg?v=1697449558" alt="Redragon K596">
+        <div><small>02 / RGB GAMING</small><h3>Redragon K596</h3><p>RGB lighting and mechanical switches</p><a href="#products" class="btn btn-primary">Xarid qilish ↗</a></div>
+      </article>
+      <article class="hero-slide blue">
+        <img src="https://cdn.shopify.com/s/files/1/0814/7284/8167/files/Blackwidow_V4_75-768_R1.webp?v=1732674229" alt="Razer BlackWidow">
+        <div><small>03 / PREMIUM</small><h3>Razer BlackWidow V4</h3><p>Premium mechanical experience</p><a href="#products" class="btn btn-primary">Xarid qilish ↗</a></div>
+      </article>
+      <article class="hero-slide green">
+        <img src="https://www.cosmicgameshub.com/images/guide-keyboards.jpg" alt="RGB klaviaturalar">
+        <div><small>04 / RGB COLLECTION</small><h3>RGB Keyboard Collection</h3><p>Find your own gaming style</p><a href="#products" class="btn btn-primary">Xarid qilish ↗</a></div>
+      </article>
+    </div>
+  </div>
+  <div class="slider-progress"><span id="sliderProgress"></span></div>
+</section>
+
+<section class="products" id="products">
+  <div class="section-top">
+    <div><span class="eyebrow">EXPLORE OUR STORE</span><h2>Bizning <span>katalog</span></h2><p>O‘zingizga mos klaviaturani tanlang.</p></div>
+    <div class="search-wrap"><input id="searchInput" placeholder="Model yoki brend qidirish..."><span>⌕</span></div>
+  </div>
+  <div class="filter-bar">
+    <div id="filters">
+      <button class="filter active" data-cat="Barchasi">Barchasi</button>
+      <button class="filter" data-cat="Gaming">Gaming</button>
+      <button class="filter" data-cat="Mexanik">Mexanik</button>
+      <button class="filter" data-cat="Simsiz">Simsiz</button>
+      <button class="filter" data-cat="Membranali">Membranali</button>
+    </div>
+    <select id="sortSelect">
+      <option value="default">Tartiblash</option>
+      <option value="cheap">Arzon narx</option>
+      <option value="expensive">Qimmat narx</option>
+    </select>
+  </div>
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<section class="offer" id="offers">
+  <div><span class="eyebrow">LIMITED TIME OFFER</span><h2>LEVEL UP.<br><span>PAY LESS.</span></h2>
+  <p>Maxsus tanlangan klaviaturalarda chegirmalar!</p>
+  <a href="#products" class="btn btn-primary">Chegirmalarni ko‘rish ↗</a></div>
+  <div class="offer-art">⌨<b>-20%</b></div>
+</section>
+
+<section class="promo">
+  <div><span class="eyebrow">EXCLUSIVE BONUS</span><h2>Promokod bilan <span>tejang.</span></h2>
+  <p>Buyurtmangiz uchun maxsus chegirma kodini kiriting.</p></div>
+  <div class="promo-box">
+    <div class="promo-input"><input id="promoInput" placeholder="PROMOKOD"><button id="promoBtn">QO‘LLASH ↗</button></div>
+    <p id="promoMessage">KEY10 · GAMING15 · SALE20</p>
+  </div>
+</section>
+
+<section class="benefits" id="about">
+  <div><span>01</span><h3>Premium sifat</h3><p>Sifatli klaviatura tanlovi.</p></div>
+  <div><span>02</span><h3>Katta assortiment</h3><p>Turli brend va modellar.</p></div>
+  <div><span>03</span><h3>Qulay tanlov</h3><p>Kompyuteringizga mos model.</p></div>
+  <div><span>04</span><h3>Maxsus narxlar</h3><p>Promokod va chegirmalar.</p></div>
+</section>
+</main>
+
+<footer>
+  <a href="#home" class="logo">KEY<span>ZONE</span><i>.</i></a>
+  <p>© 2026 KEYZONE. Barcha huquqlar himoyalangan.</p>
+  <a href="#home">Yuqoriga ↑</a>
+</footer>
+
+<div class="modal" id="cartModal">
+  <div class="modal-box">
+    <button class="close" onclick="closeCart()">×</button>
+    <h2>Savatcha <span>🛒</span></h2>
+    <div id="cartItems"></div>
+    <div class="total-box">
+      <p>Mahsulotlar: <b id="subtotal">0 so‘m</b></p>
+      <p>Promokod chegirmasi: <b id="discountAmount">0 so‘m</b></p>
+      <h3>Jami: <span id="grandTotal">0 so‘m</span></h3>
+    </div>
+    <button class="btn btn-primary wide" onclick="checkout()">BUYURTMA BERISH ↗</button>
+  </div>
+</div>
+
+<div class="modal" id="orderModal">
+  <div class="modal-box">
+    <button class="close" onclick="closeOrder()">×</button>
+    <h2>Buyurtmani <span>rasmiylashtirish</span></h2>
+    <form id="orderForm">
+      <input id="customerName" placeholder="Ismingiz" required>
+      <input id="customerPhone" type="tel" placeholder="Telefon raqamingiz" required>
+      <input id="customerAddress" placeholder="Yetkazib berish manzili" required>
+      <textarea id="customerNote" placeholder="Qo‘shimcha izoh"></textarea>
+      <button class="btn btn-primary wide">TASDIQLASH ↗</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
